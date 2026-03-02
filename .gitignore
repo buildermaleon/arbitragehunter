@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+target/
+Cargo.lock
+*.exe
+.idea/
+.vscode/
+.DS_Store
